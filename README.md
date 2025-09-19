@@ -68,7 +68,7 @@ A modern, real-time chat application built with **Rust** backend and **React** f
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/marcodonatucci/ruggine.git
    cd ruggine
    ```
 
